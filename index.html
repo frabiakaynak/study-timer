@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Study Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Study Timer</h1>
+
+    <div id="streak">🔥 Streak: 0 days</div>
+
+    <div id="time">Study: 00:00:00</div>
+    <div id="total">Break: 00:00:00 | Total Study: 00:00:00</div>
+
+    <div class="buttons">
+      <button onclick="start()">Start</button>
+      <button onclick="pause()">Pause</button>
+      <button onclick="stop()">Stop</button>
+      <button onclick="finishDay()">Finish Day</button>
+      <button onclick="resetData()">Reset</button>
+    </div>
+
+    <div id="laps">
+      <h3>Laps</h3>
+      <ul id="lapList"></ul>
+    </div>
+
+    <h3>Study Calendar</h3>
+    <div id="calendar"></div>
+
+    <img id="gif" src="" />
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

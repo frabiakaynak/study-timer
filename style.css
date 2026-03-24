@@ -1,0 +1,105 @@
+body {
+  background: radial-gradient(circle at top, #1a1a2e, #0f0f1a);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.container {
+  margin-top: 40px;
+}
+
+/*TIME*/
+#time {
+  font-size: 60px;
+  margin: 20px;
+  font-weight: bold;
+}
+
+/*BUTTONS*/
+button {
+  padding: 12px 20px;
+  margin: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(45deg, #6a5cff, #00c9ff);
+  box-shadow: 0 0 10px rgba(0, 201, 255, 0.5);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(0, 201, 255, 1);
+}
+
+/*GIF*/
+#gif {
+  width: 220px;
+  margin-top: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/*LAPS*/
+#laps {
+  margin-top: 20px;
+}
+
+#lapList li {
+  background: rgba(255,255,255,0.05);
+  margin: 5px;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+/*TAKVİM*/
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  max-width: 500px;
+  margin: 30px auto;
+}
+
+.day {
+  background: linear-gradient(145deg, #1f1f2e, #141420);
+  border-radius: 50%;
+  height: 70px;
+  width: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 11px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/*çalışılan günler*/
+.day.active {
+  background: linear-gradient(145deg, #00c9ff, #92fe9d);
+  color: black;
+  font-weight: bold;
+}
+
+/*STREAK*/
+#streak {
+  font-size: 18px;
+  margin: 10px;
+  color: #00ffcc;
+}
+
+/*MOBİL*/
+@media (max-width: 600px) {
+  #time {
+    font-size: 40px;
+  }
+
+  .day {
+    height: 50px;
+    width: 50px;
+    font-size: 10px;
+  }
+}
